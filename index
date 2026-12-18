@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanta Report Drier</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #5aa043;
+  color: #000;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  background: #fff;
+  border-radius: 50%;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo img {
+  width: 90px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.section {
+  margin: 20px 0 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.btn {
+  background: #eee;
+  border-radius: 14px;
+  padding: 16px;
+  margin: 12px 0;
+  font-size: 16px;
+  text-decoration: none;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,.2);
+}
+
+.btn:hover {
+  background: #ddd;
+}
+
+.footer {
+  margin: 25px 0 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="logo.png">
+  </div>
+
+  <!-- TITLE -->
+  <div class="title">Advanta Report CTP Tolling</div>
+
+  <div class="desc">
+    Hi! Welcome to eForm Advanta Report CTP!!<br>
+    Silahkan Operator dan QC untuk input eForm dan copy hasil inputnya.
+  </div>
+
+
+  <!-- DAILY REPORT -->
+  <div class="section">Daily Report Toller</div>
+
+  <a class="btn" href="https://script.google.com/macros/s/AKfycby6SEZCwVw0kps6KDkb5l-DHtI2uUKnrslQ9SJ6D7MIHQ7VHThT9-RO12-SdwkF2geyyQ/exec">
+    ▶️ REPORT PP FINAL
+  </a>
+
+  </div>
+
+</body>
+</html>
+
